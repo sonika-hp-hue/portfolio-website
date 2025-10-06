@@ -1,0 +1,29 @@
+body{
+  margin: 0 auto;
+  padding: 20px;
+  background-color: black;
+}
+
+.container{
+  padding: auto;
+  width: 150%;
+ background-color: rgb(131, 137, 135);
+}
+
+h1{
+  text-align: center;
+  color: rgb(73, 79, 113);
+}
+
+section{
+  padding: 20px;
+  color: rgb(8, 8, 8);
+}
+
+p{
+  color: rgb(7, 7, 11);
+}
+ footer{
+  text-align: center;
+  color: blue;
+ }
